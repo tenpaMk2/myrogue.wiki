@@ -1,0 +1,12 @@
+Welcome to the myrogue wiki!
+
+極簡単に流れだけ乗せておく。
+
+このrogueではTurnManagerがゲームの時間的な流れを管理する。
+TurnManagerは（ゲーム内での）特定の時間が来たらTurnQueueEntryをポップし、
+対応するCharacterの行動を開始する。
+
+CharacterはHeroかNPCかで行動が分かれる。
+Heroのターンが来たら、Controllerがユーザの入力を開始する。
+NPCのターンが来たら、AIがNPCの行動を決定する。
+どちらの場合も、行動が終了したら、TurnQueueEntryをTurnManagerに登録する。
